@@ -1,0 +1,9 @@
+project: savantenvs/beancount-gs
+target: account_files
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/account_files/testsuite
+cmds:
+  - cmd: /mayhem/account_files
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/beancount-gs
+target: import_csv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/import_csv/testsuite
+cmds:
+  - cmd: /mayhem/import_csv
+    libfuzzer: true
+    timeout: 30
